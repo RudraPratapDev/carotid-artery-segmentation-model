@@ -1,0 +1,6 @@
+Flask
+Flask-CORS
+opencv-python
+Pillow
+albumentations
+numpy
